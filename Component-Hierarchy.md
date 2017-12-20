@@ -5,8 +5,12 @@
 
 # NavBar 
   * App 
-    + Session Buttons Container
+    + Search Container + Search 
     + Session Buttons
+
+#Main Page 
+ * Featured Recipe 
+ * Recipe Index 
 
 # Recipes 
   * Recipe Container
