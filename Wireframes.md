@@ -13,7 +13,7 @@
 * Recipe Index Container 
   * `RecipeIndex`
   * * `RecipeItem`
-![](https://i.imgur.com/PYdweXN.png)
+![](https://i.imgur.com/kRsRoP0.png)
 
 # Recipe Box 
 * Recipe Box Container 
