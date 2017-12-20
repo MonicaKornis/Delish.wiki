@@ -6,7 +6,7 @@
 
 # Main Page/ Session Form 
 * Session Container
- - Session Form 
+    Session Form 
 ![](https://i.imgur.com/7AS4ZhP.png)
 
 # Search Page
