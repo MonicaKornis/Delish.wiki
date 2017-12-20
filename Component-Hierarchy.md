@@ -8,10 +8,6 @@
     + Search Container + Search 
     + Session Buttons
 
-#Main Page 
- * Featured Recipe 
- * Recipe Index 
-
 # Recipes 
   * Recipe Container
     + Recipe Index
