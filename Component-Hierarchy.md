@@ -5,12 +5,16 @@
 
 # NavBar 
   * App 
-    + SessionButtonsContainer
+    + Session Buttons Container
     + Session Buttons
 
 # Recipes 
-  * Recipe Container, Recipe Index, Recipe Index Item 
+  * Recipe Container
+   + Recipe Index
+   + Recipe Index Item 
 
 # Recipe Form 
+  * Recipe Container
+    + Recipe Form 
 
 # Recipe Box 
