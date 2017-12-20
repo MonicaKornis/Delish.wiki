@@ -18,3 +18,7 @@
     + Recipe Form 
 
 # Recipe Box 
+  * Recipe Box Container
+   + Recipe Box Side Bar 
+   + Recipe Box Index 
+   ++ Recipe Box Index Item 
