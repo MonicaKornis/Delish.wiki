@@ -18,4 +18,4 @@
   * Recipe Box Container
     + Recipe Box Side Bar 
     + Recipe Box Index 
-    + + Recipe Box Index Item 
+      + Recipe Box Index Item 
