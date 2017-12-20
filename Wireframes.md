@@ -11,4 +11,4 @@
 ![](https://i.imgur.com/OEpMCXe.png)
 
 # Recipe Create Page
-![](https://i.imgur.com/6xzyX30.png)
+![](https://i.imgur.com/pelgGff.png)
