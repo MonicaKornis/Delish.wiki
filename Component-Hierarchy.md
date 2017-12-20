@@ -10,8 +10,8 @@
 
 # Recipes 
   * Recipe Container
-   + Recipe Index
-   + Recipe Index Item 
+    + Recipe Index
+    + Recipe Index Item 
 
 # Recipe Form 
   * Recipe Container
