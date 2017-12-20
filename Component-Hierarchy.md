@@ -1,8 +1,8 @@
 # Functional Component Hierarchy 
  * App 
    + NavBar 
-    + + Search Container + Search 
-    + + Session Buttons
+      + Search Container + Search 
+      + Session Buttons
    + Main Page 
 
 # Recipes 
