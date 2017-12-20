@@ -1,5 +1,5 @@
 # Functional Component Hierarchy 
  * App 
-  * * NavBar 
-  * * Main Page 
+   + NavBar 
+   + Main Page 
 
