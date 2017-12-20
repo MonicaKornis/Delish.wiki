@@ -10,5 +10,7 @@
 ![](https://i.imgur.com/7AS4ZhP.png)
 
 # Search Page
-* Recipe Index Container (RecipeIndex 
+* Recipe Index Container 
+  * `RecipeIndex`
+  * * `RecipeItem`
 ![](https://i.imgur.com/PYdweXN.png)
