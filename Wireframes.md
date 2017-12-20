@@ -5,11 +5,10 @@
 
 
 # Main Page/ Session Form 
-* Session Container
-   -- Session Form 
+* Session Container 
+   `Session Form`
 ![](https://i.imgur.com/7AS4ZhP.png)
 
 # Search Page
-* Recipe Container 
-- Recipe 
+* Recipe Index Container (RecipeIndex 
 ![](https://i.imgur.com/PYdweXN.png)
