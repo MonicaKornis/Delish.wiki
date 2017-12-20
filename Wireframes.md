@@ -1,7 +1,7 @@
 # General 
 * App 
- - NavBar 
- - Main Page
+* NavBar 
+* Main Page
 
 
 # Main Page/ Session Form 
