@@ -6,8 +6,8 @@ Summary: The Delish allows users to search for recipes and save them to their â€
 
 MVP Features: 
 
-[Database Schema](https://github.com/MonicaKornis/Delish/wiki/Database-Schema)
-[Routes](https://github.com/MonicaKornis/Delish/wiki/Routes)
-[Sample State](https://github.com/MonicaKornis/Delish/wiki/Sample-State)
-[WireFrames](https://github.com/MonicaKornis/Delish/wiki/Wireframes)
-[Component Hierarchy](https://github.com/MonicaKornis/Delish/wiki/Component-Hierarchy)
+* [Database Schema](https://github.com/MonicaKornis/Delish/wiki/Database-Schema)
+* [Routes](https://github.com/MonicaKornis/Delish/wiki/Routes)
+* [Sample State](https://github.com/MonicaKornis/Delish/wiki/Sample-State)
+* [WireFrames](https://github.com/MonicaKornis/Delish/wiki/Wireframes)
+* [Component Hierarchy](https://github.com/MonicaKornis/Delish/wiki/Component-Hierarchy)
