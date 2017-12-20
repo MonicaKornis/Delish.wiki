@@ -4,10 +4,10 @@
  - Main Page
 
 
-Main Page/ Session Form 
+# Main Page/ Session Form 
 * Session Container
  - Session Form 
 ![](https://i.imgur.com/7AS4ZhP.png)
 
-Search Page
+# Search Page
 ![](https://i.imgur.com/PYdweXN.png)
