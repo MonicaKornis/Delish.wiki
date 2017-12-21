@@ -47,7 +47,6 @@ const stateShape = {
         likes: 6
       }
     },
-
     comments: {
       1: {
         authorId: 1,
