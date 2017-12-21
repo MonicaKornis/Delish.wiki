@@ -1,6 +1,5 @@
 const stateShape = {
   entities: {
-
     users: {
       1: {
         email: "xyz@gmail.com",
