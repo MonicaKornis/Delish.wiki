@@ -1,5 +1,4 @@
-
-const stateShape = {
+{
   entities: {
     users: {
       1: {
