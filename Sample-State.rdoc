@@ -1,43 +1,3 @@
- const stateShape = {
-   entities: {
-    users: {
-      1: {
-        email: "xyz@gmail.com",
-        liked_recipes_ids: [11,44],
-        authored_recipes_ids: [22]
-      },
-      2: {
-        email: "myemail@gmail.com",
-        liked_recipes_ids: [2,3,5],
-        authored_recipes_ids: [8]
-      },
-      3: {
-        email: "dankmemes@gmail.com",
-        liked_recipes_ids: [1,2,8],
-        authored_recipes_ids: [3,6,2]
-      }
-    },
-
-    recipes: {
-      1: {
-        title: "Blueberry Pie",
-        body: "xyx",
-        author_id: 1,
-        comment_ids: [23,12,1],
-        image_url: '/assets/120.png',
-        likes: 6
-      },
-      2: {
-        title: "Shakshuka",
-        body: "xyx",
-        author_id: 2,
-        comment_ids: [2,3,4],
-        image_url: '/assets/140.png',
-        likes: 6
-      },
-      3: {
-        title: "Thai Green Curry With Shrimp",
-        body: "xyx",
 const stateShape = {
   entities: {
     users: {
@@ -124,4 +84,4 @@ const stateShape = {
       email: "xyz@gmail.com",
     }
   }
-};  
+};
