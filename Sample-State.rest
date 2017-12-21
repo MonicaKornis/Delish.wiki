@@ -65,7 +65,6 @@ const stateShape = {
         likes: 22
       }
     },
-
     recipe_folders: {
      1: {
        title: 'Vegan Cakes',
@@ -73,15 +72,13 @@ const stateShape = {
        recipeIds: [34,56,70,22]
      },
    },
-
-    errors: {
-       login: ["Incorrect username/password combination"],
-       recipeForm: ["Recipe title/body cannot be blank"],
+   errors: {
+     login: ["Incorrect username/password combination"],
+     recipeForm: ["Recipe title/body cannot be blank"],
      },
-
-    session: {
-      id: 57,
-      email: "xyz@gmail.com",
+   session: {
+     id: 57,
+     email: "xyz@gmail.com",
     }
   }
 };
