@@ -1,10 +1,10 @@
 Frontend Routes 
 
-/login 
-/ index 
-/recipe/:recipe_id - show page for recipe 
-/recipe/new 
-/saved/:user_id - saved recpies page 
+* /login 
+* / index 
+* /recipe/:recipe_id - show page for recipe 
+* /recipe/new 
+* /saved/:user_id - saved recpies page 
 
 
 
