@@ -57,4 +57,9 @@
 | description   | string    | not null                      |
 | user_id       | integer   | foreign key, not null         | 
 
-
+## Recipe Folder Items 
+| column name      | data type | details                       |
+|------------------|-----------|-------------------------------|
+| id               | integer   | primary key, not null, unique |
+| recipe_id        | integer   | foreign key, not null         |
+| recipe_folder_id | integer   | foreign key, not null         |
