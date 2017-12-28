@@ -57,7 +57,7 @@
 | description   | string    | not null                      |
 | user_id       | integer   | foreign key, not null         | 
 
-## Recipe Folder Items 
+## Folder Recipes
 | column name      | data type | details                       |
 |------------------|-----------|-------------------------------|
 | id               | integer   | primary key, not null, unique |
