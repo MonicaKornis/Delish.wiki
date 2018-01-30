@@ -47,7 +47,7 @@
 | id            | integer   | primary key, not null, unique |
 | user_id       | integer   | foreign key, not null         |
 | rating        | integer   | not null, 1-5                 | 
-| user_id       | integer   | foreign key, not null         | 
+
 
 ## Recipe Folders 
 | column name   | data type | details                       |
