@@ -18,12 +18,16 @@
       * Users can search for different recipes based on ingredient/cooking technique by typing keywords in to the search bar. 
       * Adequate styling
       * Smooth, bug-free navigation
-8. Comments/Ratings 
+8. Comments
       * Users are able to rate and create comments on recipes from any recipe's show page
       * Users can delete their own comments, as well as view all the comments from other users. 
       * Adequate styling
       * Smooth, bug-free navigation
-
+9. Ratings 
+  * Users are able to rate each recipe from its show page
+      * Users can delete their own comments, as well as view all the comments from other users. 
+      * Adequate styling
+      * Smooth, bug-free navigation
 
 		
 		
