@@ -24,7 +24,7 @@
       * Adequate styling
       * Smooth, bug-free navigation
 9. Ratings 
-  * Users are able to rate each recipe from its show page
+      * Users are able to rate each recipe from its show page
       * Users can delete their own comments, as well as view all the comments from other users. 
       * Adequate styling
       * Smooth, bug-free navigation
